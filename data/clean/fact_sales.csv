@@ -1,0 +1,24 @@
+state_code,year,sales_type,sales_usd,coverage,source_url
+CA,2024,total,4660340127,calendar,https://cannabis.lacity.gov/articles/2024-us-cannabis-sales
+MI,2024,total,3025326231,calendar,https://cannabis.lacity.gov/articles/2024-us-cannabis-sales
+IL,2024,total,2007700000,calendar,https://cannabis.lacity.gov/articles/2024-us-cannabis-sales
+IL,2024,adult_use,1722700000,calendar,https://cannabis.illinois.gov/research-and-data/sales-figures.html
+MA,2024,total,1670300000,calendar,https://cannabis.lacity.gov/articles/2024-us-cannabis-sales
+MA,2024,adult_use,1645004967,calendar,https://prdext3.cga.ct.gov/2025/rpt/pdf/2025-R-0045.pdf
+MO,2024,total,1460530000,calendar,https://cannabis.lacity.gov/articles/2024-us-cannabis-sales
+CO,2024,total,1397131978,calendar,https://cannabis.lacity.gov/articles/2024-us-cannabis-sales
+MD,2024,total,1235958130,calendar,https://cannabis.lacity.gov/articles/2024-us-cannabis-sales
+WA,2024,total,1257812688,FY Jul 2023-Jun 2024,https://cannabis.lacity.gov/articles/2024-us-cannabis-sales
+NJ,2024,total,1084038162,calendar,https://cannabis.lacity.gov/articles/2024-us-cannabis-sales
+NJ,2024,adult_use,950770276,calendar,https://prdext3.cga.ct.gov/2025/rpt/pdf/2025-R-0045.pdf
+AZ,2024,total,1056312562,calendar,https://cannabis.lacity.gov/articles/2024-us-cannabis-sales
+CT,2024,adult_use,199921314,calendar,https://prdext3.cga.ct.gov/2025/rpt/pdf/2025-R-0045.pdf
+ME,2024,adult_use,243916018,calendar,https://prdext3.cga.ct.gov/2025/rpt/pdf/2025-R-0045.pdf
+RI,2024,adult_use,94092033,calendar,https://prdext3.cga.ct.gov/2025/rpt/pdf/2025-R-0045.pdf
+MT,2024,total,324271966,calendar,https://revenue.mt.gov/cannabis-sales-reports
+MT,2024,adult_use,277605823,calendar,https://revenue.mt.gov/cannabis-sales-reports
+NV,2024,total,829225193,FY Jul 2023-Jun 2024,https://ccb.nv.gov/wp-content/uploads/2024/12/CCB-DoT-Release-Annual-Cannabis-Taxable-Sales-Data-for-release.pdf
+OR,2024,adult_use,960000000,calendar,https://www.oregonlegislature.gov/citizen_engagement/Reports/2025SupplyandDemand_Full%20Report_1-29-25.pdf
+NY,2024,adult_use,869000000,calendar,https://cannabis.ny.gov/system/files/documents/2025/04/2024-ocm-market-report-release.pdf
+OH,2024,adult_use,242167020,partial Aug 6-Dec 28 2024,https://www.news5cleveland.com/news/state/ohio-recreational-marijuana-sales-topped-242-million-in-2024
+NM,2024,total,540000000,calendar (approx.),https://themarijuanaherald.com/?p=16524

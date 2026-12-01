@@ -1,0 +1,52 @@
+state_code,medical_year,cbd_lowthc_year,adult_use_legal_year,retail_open_year,is_czech_like,source_note
+AL,2021,2014,,,0,med: 2021 MPP-MED; cbd: 2014 NCSL-T2 (SB 174 Carly's Law)
+AK,1998,,2015,2016,0,med: 1998 MPP-MED; adult: 2015-02-24 MPP-AU; retail: 2016-10 MPP-AU (check: CBT 2016-10-29)
+AZ,2010,,2020,2021,0,med: 2010 MPP-MED; adult: 2020-11-30 MPP-AU; retail: 2021-01-22 MPP-AU (check: CBT 2021-01-22)
+AR,2016,,,,0,med: 2016 MPP-MED
+CA,1996,,2016,2018,0,med: 1996 MPP-MED; adult: 2016-11-09 MPP-AU; retail: 2018-01-01 MPP-AU (check: CBT 2018-01-01)
+CO,2000,,2012,2014,0,med: 2000 MPP-MED; adult: 2012-12-10 MPP-AU; retail: 2014-01-01 MPP-AU (check: CBT 2014-01-01)
+CT,2012,,2021,2023,0,med: 2012 MPP-MED; adult: 2021-07-01 MPP-AU; retail: 2023-01-10 MPP-AU (check: CBT 2023-01-10)
+DE,2011,,2023,2025,0,med: 2011 MPP-MED; adult: 2023-04-26 MPP-AU; retail: 2025-08-01 MPP-AU (check: Rockefeller 2025-08-01)
+DC,1998,,2015,,1,med: 1998 MPP-MED; adult: 2015-02-26 DC-OAG; retail: MPP-I71 (sales prohibited); note: Initiative 71: possession/home grow only; Congress (Harris rider) blocks retail; medical 1998 initiative blocked by Congress until 2009
+FL,2016,2014,,,0,med: 2016 MPP-MED; cbd: 2014 NCSL-T2 (CS for SB 1030)
+GA,,2015,,,0,cbd: 2015 NCSL-T2 (HB 1)
+HI,2000,,,,0,med: 2000 MPP-MED
+ID,,,,,0,cbd: NCSL-T2: SB 1146 vetoed 2015; note: No legal cannabis program (CDC Feb 2024)
+IL,2013,,2020,2020,0,med: 2013 MPP-MED; adult: 2020-01-01 MPP-AU; retail: 2020-01-01 MPP-AU (check: CBT 2020-01-01)
+IN,,2017,,,0,cbd: 2017 NCSL-T2 (HB 1148)
+IA,,2014,,,0,cbd: 2014 NCSL-T2 (SF 2360; HF 524 of 2017)
+KS,,,,,0,cbd: NCSL-T2 lists SB 28 (2019) - not used; note: CDC (Feb 2024) classifies KS as no legal cannabis program; SB 28 is only an affirmative defense for CBD oil; coded as prohibition (as in team's research questions)
+KY,2023,2014,,,0,med: 2023 MPP-MED; cbd: 2014 NCSL-T2 (SB 124); note: Medical law passed 2023; program operational 2025
+LA,2015,,,,0,med: 2015 MPP-MED
+ME,1999,,2017,2020,0,med: 1999 MPP-MED; adult: 2017-01-30 MPP-AU; retail: 2020-10-09 MPP-AU (check: CBT 2020-10-09)
+MD,2014,,2023,2023,0,med: 2014 MPP-MED; adult: 2023-07-01 MD-MCA; retail: 2023-07-01 MPP-AU (check: CBT 2023-07-01); note: Question 4 approved Nov 2022; possession legal from 2023-07-01
+MA,2012,,2016,2018,0,med: 2012 MPP-MED; adult: 2016-12-15 MPP-AU; retail: 2018-11-20 MPP-AU (check: CBT 2018-11-20)
+MI,2008,,2018,2019,0,med: 2008 MPP-MED; adult: 2018-12-06 MPP-AU; retail: 2019-12-01 MPP-AU (check: CBT 2019-12-01)
+MN,2014,,2023,2025,0,med: 2014 MPP-MED; adult: 2023-08-01 MN-OCM; retail: 2025-09-16 MN-OCM-2025 (check: MPP: August 2025); note: Tribal dispensaries from Aug 2023 not counted as state-licensed retail
+MS,2022,2014,,,0,med: 2022 MPP-MED; cbd: 2014 NCSL-T2 (HB 1231); note: 2020 Initiative 65 struck down by court; legislative program 2022
+MO,2018,2014,2022,2023,0,med: 2018 MPP-MED; cbd: 2014 NCSL-T2 (HB 2238); adult: 2022-12-08 MPP-AU; retail: 2023-02-03 MPP-AU (check: CBT 2023-02-03)
+MT,2004,,2021,2022,0,med: 2004 MPP-MED; adult: 2021-01-01 MPP-AU; retail: 2022-01-01 MPP-AU (check: CBT 2022-01-01)
+NE,2024,,,,0,med: 2024 MPP-MED; note: Medical initiative approved Nov 2024 (CDC Feb 2024: no program)
+NV,2000,,2017,2017,0,med: 2000 MPP-MED (1998 and 2000); adult: 2017-01-01 MPP-AU; retail: 2017-07-01 MPP-AU (check: CBT 2017-07-01); note: Constitutional amendment required second voter approval in 2000
+NH,2013,,,,0,med: 2013 MPP-MED
+NJ,2010,,2021,2022,0,med: 2010 MPP-MED; adult: 2021-02-22 MPP-AU; retail: 2022-04-21 MPP-AU (check: CBT 2022-04-21)
+NM,2007,,2021,2022,0,med: 2007 MPP-MED; adult: 2021-04-12 MPP-AU; retail: 2022-04-01 MPP-AU (check: CBT 2022-04-01)
+NY,2014,,2021,2022,0,med: 2014 MPP-MED; adult: 2021-03-31 MPP-AU; retail: 2022-12-29 MPP-AU (check: CBT 2022-12-29)
+NC,,2014,,,0,cbd: 2014 NCSL-T2 (HB 1220)
+ND,2016,,,,0,med: 2016 MPP-MED
+OH,2016,,2023,2024,0,med: 2016 MPP-MED; adult: 2023-12-07 NORML-2023; retail: 2024-08 MPP-AU (check: Ohio House 2024-08-06)
+OK,2018,2015,,,0,med: 2018 MPP-MED; cbd: 2015 NCSL-T2 (HB 2154)
+OR,1998,,2015,2015,0,med: 1998 MPP-MED; adult: 2015-07-01 MPP-AU; retail: 2015-10-01 MPP-AU (check: CBT 2015-10-01)
+PA,2016,,,,0,med: 2016 MPP-MED
+RI,2006,,2022,2022,0,med: 2006 MPP-MED; adult: 2022-05 MPP-AU; retail: 2022-12-01 MPP-AU (check: CBT 2022-12-01)
+SC,,2014,,,0,cbd: 2014 NCSL-T2 (SB 1035)
+SD,2020,,,,0,med: 2020 MPP-MED; note: 2020 adult-use Amendment A struck down by court - not adult-use
+TN,,2014,,,0,cbd: 2014 NCSL-T2 (SB 2531)
+TX,2025,2015,,,0,med: 2025 MPP-MED (expanded from low-THC); cbd: 2015 NCSL-T2 (SB 339)
+UT,2018,2014,,,0,med: 2018 MPP-MED; cbd: 2014 NCSL-T2 (HB 105)
+VT,2004,,2018,2022,0,med: 2004 MPP-MED; adult: 2018-07-01 MPP-AU; retail: 2022-10-01 MPP-AU (check: CBT 2022-10-01)
+VA,2020,,2021,,1,med: 2020 MPP-MED; cbd: NCSL-T2: HB 1445 (year not stated); adult: 2021 MPP-AU (heading 2021); retail: MPP-AU (no sales); note: Possession/home grow only; retail provisions not re-enacted
+WA,1998,,2012,2014,0,med: 1998 MPP-MED; adult: 2012-12-06 MPP-AU; retail: 2014-07 MPP-AU (check: CBT 2014-07-14)
+WV,2017,,,,0,med: 2017 MPP-MED
+WI,,2013,,,0,cbd: 2013 NCSL-T2 (AB 726)
+WY,,2015,,,0,cbd: 2015 NCSL-T2 (HB 32)

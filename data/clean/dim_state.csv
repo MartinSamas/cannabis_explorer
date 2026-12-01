@@ -1,0 +1,53 @@
+state_code,state_name,geo_type,census_region,census_division
+AK,Alaska,state,West,Pacific
+AL,Alabama,state,South,East South Central
+AR,Arkansas,state,South,West South Central
+AZ,Arizona,state,West,Mountain
+CA,California,state,West,Pacific
+CO,Colorado,state,West,Mountain
+CT,Connecticut,state,Northeast,New England
+DC,District of Columbia,dc,South,South Atlantic
+DE,Delaware,state,South,South Atlantic
+FL,Florida,state,South,South Atlantic
+GA,Georgia,state,South,South Atlantic
+HI,Hawaii,state,West,Pacific
+IA,Iowa,state,Midwest,West North Central
+ID,Idaho,state,West,Mountain
+IL,Illinois,state,Midwest,East North Central
+IN,Indiana,state,Midwest,East North Central
+KS,Kansas,state,Midwest,West North Central
+KY,Kentucky,state,South,East South Central
+LA,Louisiana,state,South,West South Central
+MA,Massachusetts,state,Northeast,New England
+MD,Maryland,state,South,South Atlantic
+ME,Maine,state,Northeast,New England
+MI,Michigan,state,Midwest,East North Central
+MN,Minnesota,state,Midwest,West North Central
+MO,Missouri,state,Midwest,West North Central
+MS,Mississippi,state,South,East South Central
+MT,Montana,state,West,Mountain
+NC,North Carolina,state,South,South Atlantic
+ND,North Dakota,state,Midwest,West North Central
+NE,Nebraska,state,Midwest,West North Central
+NH,New Hampshire,state,Northeast,New England
+NJ,New Jersey,state,Northeast,Middle Atlantic
+NM,New Mexico,state,West,Mountain
+NV,Nevada,state,West,Mountain
+NY,New York,state,Northeast,Middle Atlantic
+OH,Ohio,state,Midwest,East North Central
+OK,Oklahoma,state,South,West South Central
+OR,Oregon,state,West,Pacific
+PA,Pennsylvania,state,Northeast,Middle Atlantic
+RI,Rhode Island,state,Northeast,New England
+SC,South Carolina,state,South,South Atlantic
+SD,South Dakota,state,Midwest,West North Central
+TN,Tennessee,state,South,East South Central
+TX,Texas,state,South,West South Central
+US,United States,national,,
+UT,Utah,state,West,Mountain
+VA,Virginia,state,South,South Atlantic
+VT,Vermont,state,Northeast,New England
+WA,Washington,state,West,Pacific
+WI,Wisconsin,state,Midwest,East North Central
+WV,West Virginia,state,South,South Atlantic
+WY,Wyoming,state,West,Mountain
