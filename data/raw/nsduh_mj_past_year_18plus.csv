@@ -1,0 +1,511 @@
+outcome,age_group,year_pair,state,estimate,ci_lower,ci_upper
+Marijuana Use in Past Year,18 or Older,2012-13,Alabama,0.09618,0.081207,0.113573
+Marijuana Use in Past Year,18 or Older,2012-13,Alaska,0.20165,0.175729,0.230325
+Marijuana Use in Past Year,18 or Older,2012-13,Arizona,0.127066,0.107452,0.14966
+Marijuana Use in Past Year,18 or Older,2012-13,Arkansas,0.093673,0.078928,0.110841
+Marijuana Use in Past Year,18 or Older,2012-13,California,0.138453,0.127239,0.150484
+Marijuana Use in Past Year,18 or Older,2012-13,Colorado,0.189379,0.164975,0.216458
+Marijuana Use in Past Year,18 or Older,2012-13,Connecticut,0.137834,0.119246,0.158798
+Marijuana Use in Past Year,18 or Older,2012-13,Delaware,0.137067,0.119331,0.156969
+Marijuana Use in Past Year,18 or Older,2012-13,District of Columbia,0.212013,0.18951,0.23641
+Marijuana Use in Past Year,18 or Older,2012-13,Florida,0.112277,0.102767,0.122546
+Marijuana Use in Past Year,18 or Older,2012-13,Georgia,0.113008,0.095303,0.133518
+Marijuana Use in Past Year,18 or Older,2012-13,Hawaii,0.131883,0.112227,0.154383
+Marijuana Use in Past Year,18 or Older,2012-13,Idaho,0.094912,0.080426,0.111689
+Marijuana Use in Past Year,18 or Older,2012-13,Illinois,0.115578,0.106235,0.125626
+Marijuana Use in Past Year,18 or Older,2012-13,Indiana,0.109291,0.093795,0.126989
+Marijuana Use in Past Year,18 or Older,2012-13,Iowa,0.102358,0.086469,0.120782
+Marijuana Use in Past Year,18 or Older,2012-13,Kansas,0.080051,0.066867,0.09557
+Marijuana Use in Past Year,18 or Older,2012-13,Kentucky,0.091372,0.077643,0.107248
+Marijuana Use in Past Year,18 or Older,2012-13,Louisiana,0.105906,0.089385,0.125062
+Marijuana Use in Past Year,18 or Older,2012-13,Maine,0.162628,0.139855,0.188298
+Marijuana Use in Past Year,18 or Older,2012-13,Maryland,0.111613,0.095111,0.130565
+Marijuana Use in Past Year,18 or Older,2012-13,Massachusetts,0.15624,0.136501,0.178244
+Marijuana Use in Past Year,18 or Older,2012-13,Michigan,0.151198,0.139866,0.163273
+Marijuana Use in Past Year,18 or Older,2012-13,Minnesota,0.119266,0.101683,0.139417
+Marijuana Use in Past Year,18 or Older,2012-13,Mississippi,0.086134,0.071958,0.102793
+Marijuana Use in Past Year,18 or Older,2012-13,Missouri,0.114126,0.097305,0.133425
+Marijuana Use in Past Year,18 or Older,2012-13,Montana,0.157809,0.136355,0.181928
+Marijuana Use in Past Year,18 or Older,2012-13,Nebraska,0.09657,0.082176,0.113176
+Marijuana Use in Past Year,18 or Older,2012-13,Nevada,0.139132,0.11781,0.163598
+Marijuana Use in Past Year,18 or Older,2012-13,New Hampshire,0.151132,0.132336,0.172067
+Marijuana Use in Past Year,18 or Older,2012-13,New Jersey,0.099801,0.083682,0.118622
+Marijuana Use in Past Year,18 or Older,2012-13,New Mexico,0.147348,0.125149,0.172707
+Marijuana Use in Past Year,18 or Older,2012-13,New York,0.14083,0.129732,0.15271
+Marijuana Use in Past Year,18 or Older,2012-13,North Carolina,0.10699,0.08988,0.126903
+Marijuana Use in Past Year,18 or Older,2012-13,North Dakota,0.099276,0.085205,0.115378
+Marijuana Use in Past Year,18 or Older,2012-13,Ohio,0.127596,0.117217,0.138749
+Marijuana Use in Past Year,18 or Older,2012-13,Oklahoma,0.099148,0.083081,0.117923
+Marijuana Use in Past Year,18 or Older,2012-13,Oregon,0.192125,0.165998,0.221274
+Marijuana Use in Past Year,18 or Older,2012-13,Pennsylvania,0.111533,0.102581,0.121161
+Marijuana Use in Past Year,18 or Older,2012-13,Rhode Island,0.20209,0.178367,0.228092
+Marijuana Use in Past Year,18 or Older,2012-13,South Carolina,0.115287,0.098026,0.135133
+Marijuana Use in Past Year,18 or Older,2012-13,South Dakota,0.096109,0.080916,0.113801
+Marijuana Use in Past Year,18 or Older,2012-13,Tennessee,0.096653,0.081794,0.113877
+Marijuana Use in Past Year,18 or Older,2012-13,Texas,0.091464,0.083444,0.10017
+Marijuana Use in Past Year,18 or Older,2012-13,Utah,0.085897,0.071738,0.102542
+Marijuana Use in Past Year,18 or Older,2012-13,Vermont,0.190369,0.167791,0.215199
+Marijuana Use in Past Year,18 or Older,2012-13,Virginia,0.12215,0.105022,0.141629
+Marijuana Use in Past Year,18 or Older,2012-13,Washington,0.175783,0.154938,0.198773
+Marijuana Use in Past Year,18 or Older,2012-13,West Virginia,0.100075,0.084976,0.117512
+Marijuana Use in Past Year,18 or Older,2012-13,Wisconsin,0.109123,0.091892,0.129125
+Marijuana Use in Past Year,18 or Older,2012-13,Wyoming,0.099451,0.083717,0.117762
+Marijuana Use in Past Year,18 or Older,2022-23,Alabama,0.1700270529,0.1481535286,0.1943930429
+Marijuana Use in Past Year,18 or Older,2022-23,Alaska,0.3187608274,0.2854206922,0.3540657718
+Marijuana Use in Past Year,18 or Older,2022-23,Arizona,0.2576675459,0.2271057658,0.2907946712
+Marijuana Use in Past Year,18 or Older,2022-23,Arkansas,0.2189195145,0.1930570881,0.2471852521
+Marijuana Use in Past Year,18 or Older,2022-23,California,0.2480526272,0.232822756,0.2639360012
+Marijuana Use in Past Year,18 or Older,2022-23,Colorado,0.3111410431,0.2817853321,0.3420982832
+Marijuana Use in Past Year,18 or Older,2022-23,Connecticut,0.2659856609,0.2363388224,0.2979007113
+Marijuana Use in Past Year,18 or Older,2022-23,Delaware,0.2271995457,0.201789892,0.2547875037
+Marijuana Use in Past Year,18 or Older,2022-23,District of Columbia,0.3392014837,0.3047121934,0.37548631180000003
+Marijuana Use in Past Year,18 or Older,2022-23,Florida,0.2053399984,0.189415739,0.2222359725
+Marijuana Use in Past Year,18 or Older,2022-23,Georgia,0.2059500697,0.1851343196,0.228450109
+Marijuana Use in Past Year,18 or Older,2022-23,Hawaii,0.208072658,0.180570052,0.2385447443
+Marijuana Use in Past Year,18 or Older,2022-23,Idaho,0.2060416695,0.180109524,0.2346389971
+Marijuana Use in Past Year,18 or Older,2022-23,Illinois,0.2459360155,0.2261674762,0.2668366331
+Marijuana Use in Past Year,18 or Older,2022-23,Indiana,0.2063563727,0.1848589457,0.2296494444
+Marijuana Use in Past Year,18 or Older,2022-23,Iowa,0.1615886478,0.138006189,0.1883204848
+Marijuana Use in Past Year,18 or Older,2022-23,Kansas,0.1945746411,0.1692622055,0.2226578728
+Marijuana Use in Past Year,18 or Older,2022-23,Kentucky,0.1794330214,0.1577974735,0.2033188722
+Marijuana Use in Past Year,18 or Older,2022-23,Louisiana,0.2274271346,0.20205848270000001,0.254963137
+Marijuana Use in Past Year,18 or Older,2022-23,Maine,0.3122738124,0.2805893554,0.3458162656
+Marijuana Use in Past Year,18 or Older,2022-23,Maryland,0.2147738635,0.1876598588,0.2446257076
+Marijuana Use in Past Year,18 or Older,2022-23,Massachusetts,0.3101593986,0.2810730622,0.3408287268
+Marijuana Use in Past Year,18 or Older,2022-23,Michigan,0.2855587209,0.2670433787,0.304823926
+Marijuana Use in Past Year,18 or Older,2022-23,Minnesota,0.2520665447,0.220898585,0.286017743
+Marijuana Use in Past Year,18 or Older,2022-23,Mississippi,0.1686502893,0.146552148,0.1933257403
+Marijuana Use in Past Year,18 or Older,2022-23,Missouri,0.2813263062,0.2510969468,0.3136706737
+Marijuana Use in Past Year,18 or Older,2022-23,Montana,0.3024044838,0.2700549456,0.3368409212
+Marijuana Use in Past Year,18 or Older,2022-23,Nebraska,0.1779841838,0.155945035,0.2023911863
+Marijuana Use in Past Year,18 or Older,2022-23,Nevada,0.313947567,0.2835475371,0.3460327094
+Marijuana Use in Past Year,18 or Older,2022-23,New Hampshire,0.2509119139,0.2247295369,0.2790467514
+Marijuana Use in Past Year,18 or Older,2022-23,New Jersey,0.2162890829,0.1936231765,0.2408159199
+Marijuana Use in Past Year,18 or Older,2022-23,New Mexico,0.31388553,0.2830719854,0.3464324549
+Marijuana Use in Past Year,18 or Older,2022-23,New York,0.2374980942,0.22086947740000001,0.2549689426
+Marijuana Use in Past Year,18 or Older,2022-23,North Carolina,0.1795108954,0.1586633586,0.202438582
+Marijuana Use in Past Year,18 or Older,2022-23,North Dakota,0.1831529424,0.1557400923,0.2141669029
+Marijuana Use in Past Year,18 or Older,2022-23,Ohio,0.2380223523,0.2204783642,0.2565029955
+Marijuana Use in Past Year,18 or Older,2022-23,Oklahoma,0.2808119005,0.2519021559,0.3116572795
+Marijuana Use in Past Year,18 or Older,2022-23,Oregon,0.3209845684,0.2869680716,0.357014363
+Marijuana Use in Past Year,18 or Older,2022-23,Pennsylvania,0.213067665,0.1954131891,0.2318574976
+Marijuana Use in Past Year,18 or Older,2022-23,Rhode Island,0.2806592958,0.2495558976,0.3140171464
+Marijuana Use in Past Year,18 or Older,2022-23,South Carolina,0.1871858118,0.16091939,0.2166327143
+Marijuana Use in Past Year,18 or Older,2022-23,South Dakota,0.1968562064,0.1703461121,0.2263662768
+Marijuana Use in Past Year,18 or Older,2022-23,Tennessee,0.2082580692,0.1841625618,0.2345996349
+Marijuana Use in Past Year,18 or Older,2022-23,Texas,0.1723824478,0.1589306587,0.1867200258
+Marijuana Use in Past Year,18 or Older,2022-23,Utah,0.1718100042,0.1521460994,0.1934355214
+Marijuana Use in Past Year,18 or Older,2022-23,Vermont,0.358854647,0.3244880473,0.3947341256
+Marijuana Use in Past Year,18 or Older,2022-23,Virginia,0.2007472613,0.1825312504,0.2202912828
+Marijuana Use in Past Year,18 or Older,2022-23,Washington,0.3013855449,0.2714043082,0.3331642733
+Marijuana Use in Past Year,18 or Older,2022-23,West Virginia,0.1899929677,0.1629480471,0.2203449987
+Marijuana Use in Past Year,18 or Older,2022-23,Wisconsin,0.2304376233,0.2059219397,0.2569276296
+Marijuana Use in Past Year,18 or Older,2022-23,Wyoming,0.1638226394,0.1374787987,0.1940786415
+Marijuana Use in Past Year,18 or Older,2023-24,Alabama,0.1734064492,0.1533381746,0.195494728
+Marijuana Use in Past Year,18 or Older,2023-24,Alaska,0.2859418224,0.2538969504,0.3202949014
+Marijuana Use in Past Year,18 or Older,2023-24,Arizona,0.2544428247,0.2249190062,0.2864100083
+Marijuana Use in Past Year,18 or Older,2023-24,Arkansas,0.2463811097,0.2192038798,0.2757378851
+Marijuana Use in Past Year,18 or Older,2023-24,California,0.2290830074,0.215719147,0.2430182301
+Marijuana Use in Past Year,18 or Older,2023-24,Colorado,0.3484715178,0.3179009903,0.3803425835
+Marijuana Use in Past Year,18 or Older,2023-24,Connecticut,0.2664118015,0.2341389177,0.3013825342
+Marijuana Use in Past Year,18 or Older,2023-24,Delaware,0.2492245727,0.2245497247,0.2756470188
+Marijuana Use in Past Year,18 or Older,2023-24,District of Columbia,0.3343285056,0.3006091441,0.369830131
+Marijuana Use in Past Year,18 or Older,2023-24,Florida,0.2065394908,0.1906055692,0.2234377189
+Marijuana Use in Past Year,18 or Older,2023-24,Georgia,0.2350616105,0.2118064644,0.2600277028
+Marijuana Use in Past Year,18 or Older,2023-24,Hawaii,0.1720584577,0.147494316,0.1997550047
+Marijuana Use in Past Year,18 or Older,2023-24,Idaho,0.2055347696,0.1787742643,0.2351539965
+Marijuana Use in Past Year,18 or Older,2023-24,Illinois,0.264729727,0.2448349305,0.2856296764
+Marijuana Use in Past Year,18 or Older,2023-24,Indiana,0.2366076397,0.2122992342,0.2627708771
+Marijuana Use in Past Year,18 or Older,2023-24,Iowa,0.1948459795,0.1706968743,0.2214990415
+Marijuana Use in Past Year,18 or Older,2023-24,Kansas,0.2172501523,0.1921807325,0.2445996112
+Marijuana Use in Past Year,18 or Older,2023-24,Kentucky,0.1953233683,0.1721027916,0.2208412064
+Marijuana Use in Past Year,18 or Older,2023-24,Louisiana,0.2349071701,0.2085328482,0.2635066286
+Marijuana Use in Past Year,18 or Older,2023-24,Maine,0.3473302249,0.3101901138,0.3864261222
+Marijuana Use in Past Year,18 or Older,2023-24,Maryland,0.225246836,0.1969782313,0.2562775914
+Marijuana Use in Past Year,18 or Older,2023-24,Massachusetts,0.3126254144,0.2787470974,0.34863096
+Marijuana Use in Past Year,18 or Older,2023-24,Michigan,0.2953291059,0.2760185374,0.3154021058
+Marijuana Use in Past Year,18 or Older,2023-24,Minnesota,0.2595428523,0.230276917,0.2911214596
+Marijuana Use in Past Year,18 or Older,2023-24,Mississippi,0.167552012,0.1467911955,0.1905931454
+Marijuana Use in Past Year,18 or Older,2023-24,Missouri,0.3016190248,0.2730486974,0.3318142749
+Marijuana Use in Past Year,18 or Older,2023-24,Montana,0.3278292037,0.2952570029,0.3621482076
+Marijuana Use in Past Year,18 or Older,2023-24,Nebraska,0.18120904,0.1589140735,0.2058663052
+Marijuana Use in Past Year,18 or Older,2023-24,Nevada,0.315381429,0.285978252,0.3463413405
+Marijuana Use in Past Year,18 or Older,2023-24,New Hampshire,0.2793103506,0.2485732475,0.3122687455
+Marijuana Use in Past Year,18 or Older,2023-24,New Jersey,0.2111471435,0.188854849,0.235307464
+Marijuana Use in Past Year,18 or Older,2023-24,New Mexico,0.3212583926,0.2894143298,0.3548564972
+Marijuana Use in Past Year,18 or Older,2023-24,New York,0.2425677206,0.2257258785,0.2602438042
+Marijuana Use in Past Year,18 or Older,2023-24,North Carolina,0.1777568843,0.1580559318,0.199332094
+Marijuana Use in Past Year,18 or Older,2023-24,North Dakota,0.1890293337,0.1642124626,0.2166246188
+Marijuana Use in Past Year,18 or Older,2023-24,Ohio,0.2447634676,0.226534112,0.2639591362
+Marijuana Use in Past Year,18 or Older,2023-24,Oklahoma,0.2814072271,0.2534962493,0.311110577
+Marijuana Use in Past Year,18 or Older,2023-24,Oregon,0.3277413676,0.295561942,0.3616257823
+Marijuana Use in Past Year,18 or Older,2023-24,Pennsylvania,0.2136201327,0.1954502343,0.2329900209
+Marijuana Use in Past Year,18 or Older,2023-24,Rhode Island,0.302607918,0.2712719584,0.3358951748
+Marijuana Use in Past Year,18 or Older,2023-24,South Carolina,0.1981807531,0.1720467426,0.2271952077
+Marijuana Use in Past Year,18 or Older,2023-24,South Dakota,0.1978653781,0.1713704265,0.227332809
+Marijuana Use in Past Year,18 or Older,2023-24,Tennessee,0.2112436582,0.1871773098,0.2375002013
+Marijuana Use in Past Year,18 or Older,2023-24,Texas,0.1593999514,0.1464583762,0.1732529677
+Marijuana Use in Past Year,18 or Older,2023-24,Utah,0.1677784741,0.1479128839,0.1897180844
+Marijuana Use in Past Year,18 or Older,2023-24,Vermont,0.3756705095,0.3380816581,0.4148194981
+Marijuana Use in Past Year,18 or Older,2023-24,Virginia,0.2109070927,0.1903228733,0.2330767195
+Marijuana Use in Past Year,18 or Older,2023-24,Washington,0.2731770372,0.2455936704,0.3026156833
+Marijuana Use in Past Year,18 or Older,2023-24,West Virginia,0.181877947,0.1580272249,0.208437264
+Marijuana Use in Past Year,18 or Older,2023-24,Wisconsin,0.2286800081,0.2048592563,0.254384465
+Marijuana Use in Past Year,18 or Older,2023-24,Wyoming,0.1909962924,0.1627054055,0.2228968078
+Marijuana Use in Past Year,18 or Older,2013-14,Alabama,0.099919,0.08475,0.117454
+Marijuana Use in Past Year,18 or Older,2013-14,Alaska,0.198621,0.175957,0.223412
+Marijuana Use in Past Year,18 or Older,2013-14,Arizona,0.135304,0.116194,0.156998
+Marijuana Use in Past Year,18 or Older,2013-14,Arkansas,0.112214,0.095875,0.130935
+Marijuana Use in Past Year,18 or Older,2013-14,California,0.144366,0.134317,0.155031
+Marijuana Use in Past Year,18 or Older,2013-14,Colorado,0.207368,0.184121,0.232713
+Marijuana Use in Past Year,18 or Older,2013-14,Connecticut,0.138281,0.119282,0.159758
+Marijuana Use in Past Year,18 or Older,2013-14,Delaware,0.138705,0.120096,0.159673
+Marijuana Use in Past Year,18 or Older,2013-14,District of Columbia,0.218262,0.195233,0.243187
+Marijuana Use in Past Year,18 or Older,2013-14,Florida,0.116712,0.107481,0.126624
+Marijuana Use in Past Year,18 or Older,2013-14,Georgia,0.118164,0.10129,0.13742
+Marijuana Use in Past Year,18 or Older,2013-14,Hawaii,0.124558,0.105957,0.14589
+Marijuana Use in Past Year,18 or Older,2013-14,Idaho,0.112697,0.096496,0.131224
+Marijuana Use in Past Year,18 or Older,2013-14,Illinois,0.121734,0.111784,0.132438
+Marijuana Use in Past Year,18 or Older,2013-14,Indiana,0.128955,0.112133,0.147879
+Marijuana Use in Past Year,18 or Older,2013-14,Iowa,0.097075,0.08306,0.113163
+Marijuana Use in Past Year,18 or Older,2013-14,Kansas,0.109342,0.093831,0.127058
+Marijuana Use in Past Year,18 or Older,2013-14,Kentucky,0.109874,0.0936,0.128575
+Marijuana Use in Past Year,18 or Older,2013-14,Louisiana,0.11185,0.095728,0.130296
+Marijuana Use in Past Year,18 or Older,2013-14,Maine,0.197598,0.173053,0.224678
+Marijuana Use in Past Year,18 or Older,2013-14,Maryland,0.133308,0.114695,0.154416
+Marijuana Use in Past Year,18 or Older,2013-14,Massachusetts,0.173818,0.152777,0.197083
+Marijuana Use in Past Year,18 or Older,2013-14,Michigan,0.156504,0.145081,0.168649
+Marijuana Use in Past Year,18 or Older,2013-14,Minnesota,0.122762,0.105815,0.141993
+Marijuana Use in Past Year,18 or Older,2013-14,Mississippi,0.092747,0.078378,0.109436
+Marijuana Use in Past Year,18 or Older,2013-14,Missouri,0.127511,0.109838,0.147558
+Marijuana Use in Past Year,18 or Older,2013-14,Montana,0.141308,0.121967,0.163145
+Marijuana Use in Past Year,18 or Older,2013-14,Nebraska,0.102322,0.087416,0.119437
+Marijuana Use in Past Year,18 or Older,2013-14,Nevada,0.128591,0.109748,0.150125
+Marijuana Use in Past Year,18 or Older,2013-14,New Hampshire,0.168476,0.148499,0.190538
+Marijuana Use in Past Year,18 or Older,2013-14,New Jersey,0.11083,0.095168,0.128703
+Marijuana Use in Past Year,18 or Older,2013-14,New Mexico,0.15574,0.133161,0.181347
+Marijuana Use in Past Year,18 or Older,2013-14,New York,0.142623,0.131713,0.154276
+Marijuana Use in Past Year,18 or Older,2013-14,North Carolina,0.120059,0.104149,0.138026
+Marijuana Use in Past Year,18 or Older,2013-14,North Dakota,0.102463,0.08851,0.118331
+Marijuana Use in Past Year,18 or Older,2013-14,Ohio,0.115932,0.106139,0.126501
+Marijuana Use in Past Year,18 or Older,2013-14,Oklahoma,0.106685,0.091104,0.124565
+Marijuana Use in Past Year,18 or Older,2013-14,Oregon,0.194952,0.171041,0.221314
+Marijuana Use in Past Year,18 or Older,2013-14,Pennsylvania,0.116305,0.106558,0.126817
+Marijuana Use in Past Year,18 or Older,2013-14,Rhode Island,0.191294,0.169257,0.215455
+Marijuana Use in Past Year,18 or Older,2013-14,South Carolina,0.114506,0.098466,0.132772
+Marijuana Use in Past Year,18 or Older,2013-14,South Dakota,0.088662,0.075089,0.104411
+Marijuana Use in Past Year,18 or Older,2013-14,Tennessee,0.101571,0.086266,0.119238
+Marijuana Use in Past Year,18 or Older,2013-14,Texas,0.093694,0.085655,0.102404
+Marijuana Use in Past Year,18 or Older,2013-14,Utah,0.098076,0.082895,0.115686
+Marijuana Use in Past Year,18 or Older,2013-14,Vermont,0.201145,0.178519,0.225851
+Marijuana Use in Past Year,18 or Older,2013-14,Virginia,0.130778,0.114371,0.149143
+Marijuana Use in Past Year,18 or Older,2013-14,Washington,0.190558,0.168818,0.214377
+Marijuana Use in Past Year,18 or Older,2013-14,West Virginia,0.109327,0.093428,0.127552
+Marijuana Use in Past Year,18 or Older,2013-14,Wisconsin,0.116393,0.100066,0.134986
+Marijuana Use in Past Year,18 or Older,2013-14,Wyoming,0.105825,0.089955,0.124114
+Marijuana Use in Past Year,18 or Older,2014-15,Alabama,0.095912,0.082067,0.111808
+Marijuana Use in Past Year,18 or Older,2014-15,Alaska,0.223113,0.201093,0.2468
+Marijuana Use in Past Year,18 or Older,2014-15,Arizona,0.130823,0.113853,0.149894
+Marijuana Use in Past Year,18 or Older,2014-15,Arkansas,0.115358,0.100138,0.132552
+Marijuana Use in Past Year,18 or Older,2014-15,California,0.153641,0.144235,0.163543
+Marijuana Use in Past Year,18 or Older,2014-15,Colorado,0.235701,0.212286,0.260843
+Marijuana Use in Past Year,18 or Older,2014-15,Connecticut,0.156785,0.138308,0.177223
+Marijuana Use in Past Year,18 or Older,2014-15,Delaware,0.130583,0.114331,0.148757
+Marijuana Use in Past Year,18 or Older,2014-15,District of Columbia,0.239018,0.217068,0.262443
+Marijuana Use in Past Year,18 or Older,2014-15,Florida,0.125139,0.115441,0.135526
+Marijuana Use in Past Year,18 or Older,2014-15,Georgia,0.12786,0.114192,0.1429
+Marijuana Use in Past Year,18 or Older,2014-15,Hawaii,0.126189,0.108985,0.145663
+Marijuana Use in Past Year,18 or Older,2014-15,Idaho,0.111655,0.0963,0.129109
+Marijuana Use in Past Year,18 or Older,2014-15,Illinois,0.125648,0.114923,0.137219
+Marijuana Use in Past Year,18 or Older,2014-15,Indiana,0.138916,0.121918,0.157857
+Marijuana Use in Past Year,18 or Older,2014-15,Iowa,0.090097,0.077378,0.10467
+Marijuana Use in Past Year,18 or Older,2014-15,Kansas,0.12368,0.107928,0.141367
+Marijuana Use in Past Year,18 or Older,2014-15,Kentucky,0.123376,0.106857,0.142043
+Marijuana Use in Past Year,18 or Older,2014-15,Louisiana,0.113489,0.098016,0.131051
+Marijuana Use in Past Year,18 or Older,2014-15,Maine,0.198796,0.176079,0.223648
+Marijuana Use in Past Year,18 or Older,2014-15,Maryland,0.152012,0.133293,0.172836
+Marijuana Use in Past Year,18 or Older,2014-15,Massachusetts,0.184724,0.164239,0.20713
+Marijuana Use in Past Year,18 or Older,2014-15,Michigan,0.152127,0.140419,0.164625
+Marijuana Use in Past Year,18 or Older,2014-15,Minnesota,0.128185,0.111407,0.147072
+Marijuana Use in Past Year,18 or Older,2014-15,Mississippi,0.085748,0.072793,0.100757
+Marijuana Use in Past Year,18 or Older,2014-15,Missouri,0.135903,0.118718,0.155137
+Marijuana Use in Past Year,18 or Older,2014-15,Montana,0.154498,0.136229,0.174721
+Marijuana Use in Past Year,18 or Older,2014-15,Nebraska,0.108055,0.093775,0.124211
+Marijuana Use in Past Year,18 or Older,2014-15,Nevada,0.128939,0.110824,0.149516
+Marijuana Use in Past Year,18 or Older,2014-15,New Hampshire,0.174403,0.15455,0.196215
+Marijuana Use in Past Year,18 or Older,2014-15,New Jersey,0.11808,0.104561,0.133087
+Marijuana Use in Past Year,18 or Older,2014-15,New Mexico,0.146721,0.12708,0.168811
+Marijuana Use in Past Year,18 or Older,2014-15,New York,0.152144,0.14141,0.163537
+Marijuana Use in Past Year,18 or Older,2014-15,North Carolina,0.118235,0.105667,0.132077
+Marijuana Use in Past Year,18 or Older,2014-15,North Dakota,0.097215,0.084318,0.111843
+Marijuana Use in Past Year,18 or Older,2014-15,Ohio,0.122135,0.11188,0.13319
+Marijuana Use in Past Year,18 or Older,2014-15,Oklahoma,0.112262,0.096732,0.129926
+Marijuana Use in Past Year,18 or Older,2014-15,Oregon,0.195931,0.175373,0.218261
+Marijuana Use in Past Year,18 or Older,2014-15,Pennsylvania,0.123957,0.113057,0.135746
+Marijuana Use in Past Year,18 or Older,2014-15,Rhode Island,0.190384,0.169047,0.213723
+Marijuana Use in Past Year,18 or Older,2014-15,South Carolina,0.126142,0.111334,0.142604
+Marijuana Use in Past Year,18 or Older,2014-15,South Dakota,0.107616,0.092748,0.12454
+Marijuana Use in Past Year,18 or Older,2014-15,Tennessee,0.110331,0.094907,0.127906
+Marijuana Use in Past Year,18 or Older,2014-15,Texas,0.099044,0.090844,0.107896
+Marijuana Use in Past Year,18 or Older,2014-15,Utah,0.090856,0.077565,0.106163
+Marijuana Use in Past Year,18 or Older,2014-15,Vermont,0.207971,0.186411,0.231315
+Marijuana Use in Past Year,18 or Older,2014-15,Virginia,0.115516,0.102864,0.1295
+Marijuana Use in Past Year,18 or Older,2014-15,Washington,0.176781,0.156479,0.199095
+Marijuana Use in Past Year,18 or Older,2014-15,West Virginia,0.109708,0.094244,0.127352
+Marijuana Use in Past Year,18 or Older,2014-15,Wisconsin,0.118489,0.103226,0.135668
+Marijuana Use in Past Year,18 or Older,2014-15,Wyoming,0.106217,0.091086,0.123521
+Marijuana Use in Past Year,18 or Older,2015-16,Alabama,0.09441,0.081089,0.109657
+Marijuana Use in Past Year,18 or Older,2015-16,Alaska,0.234647,0.211556,0.259429
+Marijuana Use in Past Year,18 or Older,2015-16,Arizona,0.122612,0.106469,0.140817
+Marijuana Use in Past Year,18 or Older,2015-16,Arkansas,0.111832,0.096487,0.129267
+Marijuana Use in Past Year,18 or Older,2015-16,California,0.165421,0.155482,0.175863
+Marijuana Use in Past Year,18 or Older,2015-16,Colorado,0.238245,0.214213,0.264066
+Marijuana Use in Past Year,18 or Older,2015-16,Connecticut,0.151811,0.133255,0.172438
+Marijuana Use in Past Year,18 or Older,2015-16,Delaware,0.130705,0.113494,0.150083
+Marijuana Use in Past Year,18 or Older,2015-16,District of Columbia,0.252978,0.230708,0.276625
+Marijuana Use in Past Year,18 or Older,2015-16,Florida,0.131021,0.121042,0.14169
+Marijuana Use in Past Year,18 or Older,2015-16,Georgia,0.126362,0.113102,0.140929
+Marijuana Use in Past Year,18 or Older,2015-16,Hawaii,0.130188,0.112697,0.149935
+Marijuana Use in Past Year,18 or Older,2015-16,Idaho,0.116146,0.10096,0.133277
+Marijuana Use in Past Year,18 or Older,2015-16,Illinois,0.12359,0.112574,0.13552
+Marijuana Use in Past Year,18 or Older,2015-16,Indiana,0.133321,0.117243,0.151226
+Marijuana Use in Past Year,18 or Older,2015-16,Iowa,0.096789,0.082822,0.11282
+Marijuana Use in Past Year,18 or Older,2015-16,Kansas,0.110323,0.095097,0.127643
+Marijuana Use in Past Year,18 or Older,2015-16,Kentucky,0.128434,0.112018,0.146859
+Marijuana Use in Past Year,18 or Older,2015-16,Louisiana,0.113296,0.098595,0.129872
+Marijuana Use in Past Year,18 or Older,2015-16,Maine,0.201209,0.178389,0.226143
+Marijuana Use in Past Year,18 or Older,2015-16,Maryland,0.15666,0.139375,0.175651
+Marijuana Use in Past Year,18 or Older,2015-16,Massachusetts,0.190201,0.169646,0.212608
+Marijuana Use in Past Year,18 or Older,2015-16,Michigan,0.1581,0.145717,0.171324
+Marijuana Use in Past Year,18 or Older,2015-16,Minnesota,0.129201,0.11278,0.147615
+Marijuana Use in Past Year,18 or Older,2015-16,Mississippi,0.094336,0.080474,0.110299
+Marijuana Use in Past Year,18 or Older,2015-16,Missouri,0.132588,0.116612,0.150379
+Marijuana Use in Past Year,18 or Older,2015-16,Montana,0.185374,0.165124,0.207489
+Marijuana Use in Past Year,18 or Older,2015-16,Nebraska,0.113247,0.09735,0.131364
+Marijuana Use in Past Year,18 or Older,2015-16,Nevada,0.129767,0.11155,0.150455
+Marijuana Use in Past Year,18 or Older,2015-16,New Hampshire,0.17887,0.158803,0.200868
+Marijuana Use in Past Year,18 or Older,2015-16,New Jersey,0.121367,0.107555,0.136681
+Marijuana Use in Past Year,18 or Older,2015-16,New Mexico,0.158847,0.13831,0.181789
+Marijuana Use in Past Year,18 or Older,2015-16,New York,0.150877,0.140304,0.162097
+Marijuana Use in Past Year,18 or Older,2015-16,North Carolina,0.120017,0.107013,0.134363
+Marijuana Use in Past Year,18 or Older,2015-16,North Dakota,0.095992,0.082189,0.111831
+Marijuana Use in Past Year,18 or Older,2015-16,Ohio,0.13996,0.127819,0.153052
+Marijuana Use in Past Year,18 or Older,2015-16,Oklahoma,0.11186,0.095974,0.129998
+Marijuana Use in Past Year,18 or Older,2015-16,Oregon,0.231875,0.210215,0.255047
+Marijuana Use in Past Year,18 or Older,2015-16,Pennsylvania,0.132474,0.121024,0.14483
+Marijuana Use in Past Year,18 or Older,2015-16,Rhode Island,0.206152,0.183516,0.230791
+Marijuana Use in Past Year,18 or Older,2015-16,South Carolina,0.108881,0.093958,0.125845
+Marijuana Use in Past Year,18 or Older,2015-16,South Dakota,0.118392,0.101706,0.137397
+Marijuana Use in Past Year,18 or Older,2015-16,Tennessee,0.1292,0.112228,0.148311
+Marijuana Use in Past Year,18 or Older,2015-16,Texas,0.100992,0.092627,0.110022
+Marijuana Use in Past Year,18 or Older,2015-16,Utah,0.096211,0.08209,0.112464
+Marijuana Use in Past Year,18 or Older,2015-16,Vermont,0.223157,0.199202,0.249097
+Marijuana Use in Past Year,18 or Older,2015-16,Virginia,0.111125,0.098758,0.124826
+Marijuana Use in Past Year,18 or Older,2015-16,Washington,0.194513,0.172232,0.218914
+Marijuana Use in Past Year,18 or Older,2015-16,West Virginia,0.113689,0.097572999999999993,0.132078
+Marijuana Use in Past Year,18 or Older,2015-16,Wisconsin,0.120051,0.104241,0.13789
+Marijuana Use in Past Year,18 or Older,2015-16,Wyoming,0.104175,0.08901,0.12158
+Marijuana Use in Past Year,18 or Older,2016-17,Alabama,0.106307,0.091607,0.123046
+Marijuana Use in Past Year,18 or Older,2016-17,Alaska,0.234288,0.210607,0.259756
+Marijuana Use in Past Year,18 or Older,2016-17,Arizona,0.141447,0.122028,0.163382
+Marijuana Use in Past Year,18 or Older,2016-17,Arkansas,0.127845,0.11154,0.14614
+Marijuana Use in Past Year,18 or Older,2016-17,California,0.178059,0.167937,0.188653
+Marijuana Use in Past Year,18 or Older,2016-17,Colorado,0.256547,0.232377,0.282305
+Marijuana Use in Past Year,18 or Older,2016-17,Connecticut,0.163684,0.145116,0.184115
+Marijuana Use in Past Year,18 or Older,2016-17,Delaware,0.149192,0.130972,0.169453
+Marijuana Use in Past Year,18 or Older,2016-17,District of Columbia,0.270078,0.245939,0.295658
+Marijuana Use in Past Year,18 or Older,2016-17,Florida,0.137066,0.126341,0.148546
+Marijuana Use in Past Year,18 or Older,2016-17,Georgia,0.117844,0.104677,0.132422
+Marijuana Use in Past Year,18 or Older,2016-17,Hawaii,0.13291,0.114267,0.154065
+Marijuana Use in Past Year,18 or Older,2016-17,Idaho,0.127004,0.110509,0.145558
+Marijuana Use in Past Year,18 or Older,2016-17,Illinois,0.138843,0.126762,0.151875
+Marijuana Use in Past Year,18 or Older,2016-17,Indiana,0.145421,0.128313,0.164379
+Marijuana Use in Past Year,18 or Older,2016-17,Iowa,0.115062,0.099946,0.132129
+Marijuana Use in Past Year,18 or Older,2016-17,Kansas,0.119525,0.103257,0.137962
+Marijuana Use in Past Year,18 or Older,2016-17,Kentucky,0.129518,0.112632,0.148513
+Marijuana Use in Past Year,18 or Older,2016-17,Louisiana,0.124793,0.108488,0.143154
+Marijuana Use in Past Year,18 or Older,2016-17,Maine,0.224586,0.201108,0.249946
+Marijuana Use in Past Year,18 or Older,2016-17,Maryland,0.156496,0.138966,0.175786
+Marijuana Use in Past Year,18 or Older,2016-17,Massachusetts,0.202787,0.181576,0.225792
+Marijuana Use in Past Year,18 or Older,2016-17,Michigan,0.169431,0.156947,0.182694
+Marijuana Use in Past Year,18 or Older,2016-17,Minnesota,0.13783,0.12092,0.156683
+Marijuana Use in Past Year,18 or Older,2016-17,Mississippi,0.114758,0.099106,0.132519
+Marijuana Use in Past Year,18 or Older,2016-17,Missouri,0.139464,0.122591,0.158241
+Marijuana Use in Past Year,18 or Older,2016-17,Montana,0.198617,0.177381,0.221711
+Marijuana Use in Past Year,18 or Older,2016-17,Nebraska,0.114582,0.099799,0.131237
+Marijuana Use in Past Year,18 or Older,2016-17,Nevada,0.170627,0.149271,0.19434
+Marijuana Use in Past Year,18 or Older,2016-17,New Hampshire,0.189018,0.169053,0.210744
+Marijuana Use in Past Year,18 or Older,2016-17,New Jersey,0.122116,0.108675,0.136963
+Marijuana Use in Past Year,18 or Older,2016-17,New Mexico,0.177094,0.156315,0.199981
+Marijuana Use in Past Year,18 or Older,2016-17,New York,0.14738,0.13682,0.158605
+Marijuana Use in Past Year,18 or Older,2016-17,North Carolina,0.122252,0.109142,0.136694
+Marijuana Use in Past Year,18 or Older,2016-17,North Dakota,0.110166,0.094889,0.127556
+Marijuana Use in Past Year,18 or Older,2016-17,Ohio,0.13923,0.127401,0.151965
+Marijuana Use in Past Year,18 or Older,2016-17,Oklahoma,0.121803,0.105403,0.140353
+Marijuana Use in Past Year,18 or Older,2016-17,Oregon,0.273788,0.248901,0.30017
+Marijuana Use in Past Year,18 or Older,2016-17,Pennsylvania,0.134725,0.123334,0.146992
+Marijuana Use in Past Year,18 or Older,2016-17,Rhode Island,0.212381,0.19053,0.236007
+Marijuana Use in Past Year,18 or Older,2016-17,South Carolina,0.111433,0.096564,0.128266
+Marijuana Use in Past Year,18 or Older,2016-17,South Dakota,0.123289,0.107456,0.141086
+Marijuana Use in Past Year,18 or Older,2016-17,Tennessee,0.135546,0.118147,0.155057
+Marijuana Use in Past Year,18 or Older,2016-17,Texas,0.106663,0.097859,0.116158
+Marijuana Use in Past Year,18 or Older,2016-17,Utah,0.105777,0.090972,0.122668
+Marijuana Use in Past Year,18 or Older,2016-17,Vermont,0.243369,0.218877,0.269656
+Marijuana Use in Past Year,18 or Older,2016-17,Virginia,0.119177,0.106432,0.133221
+Marijuana Use in Past Year,18 or Older,2016-17,Washington,0.23207,0.208146,0.257849
+Marijuana Use in Past Year,18 or Older,2016-17,West Virginia,0.131019,0.113702,0.150525
+Marijuana Use in Past Year,18 or Older,2016-17,Wisconsin,0.127055,0.110812,0.14529
+Marijuana Use in Past Year,18 or Older,2016-17,Wyoming,0.121858,0.105383,0.140504
+Marijuana Use in Past Year,18 or Older,2017-18,Alabama,0.12822,0.111329,0.147251
+Marijuana Use in Past Year,18 or Older,2017-18,Alaska,0.245222,0.220963,0.271218
+Marijuana Use in Past Year,18 or Older,2017-18,Arizona,0.172006,0.150034,0.196453
+Marijuana Use in Past Year,18 or Older,2017-18,Arkansas,0.136093,0.118917,0.155311
+Marijuana Use in Past Year,18 or Older,2017-18,California,0.188938,0.178831,0.199477
+Marijuana Use in Past Year,18 or Older,2017-18,Colorado,0.27772,0.252106,0.304875
+Marijuana Use in Past Year,18 or Older,2017-18,Connecticut,0.186799,0.166568,0.208871
+Marijuana Use in Past Year,18 or Older,2017-18,Delaware,0.173956,0.154269,0.195574
+Marijuana Use in Past Year,18 or Older,2017-18,District of Columbia,0.270297,0.243954,0.298363
+Marijuana Use in Past Year,18 or Older,2017-18,Florida,0.144509,0.133476,0.156291
+Marijuana Use in Past Year,18 or Older,2017-18,Georgia,0.13714199999999999,0.123217,0.152368
+Marijuana Use in Past Year,18 or Older,2017-18,Hawaii,0.145613,0.126769,0.166724
+Marijuana Use in Past Year,18 or Older,2017-18,Idaho,0.13957,0.122322,0.15881
+Marijuana Use in Past Year,18 or Older,2017-18,Illinois,0.154085,0.1416,0.167455
+Marijuana Use in Past Year,18 or Older,2017-18,Indiana,0.158931,0.140195,0.179648
+Marijuana Use in Past Year,18 or Older,2017-18,Iowa,0.126134,0.110628,0.143464
+Marijuana Use in Past Year,18 or Older,2017-18,Kansas,0.139329,0.120927,0.16002
+Marijuana Use in Past Year,18 or Older,2017-18,Kentucky,0.129961,0.112719,0.149397
+Marijuana Use in Past Year,18 or Older,2017-18,Louisiana,0.125427,0.108954,0.143987
+Marijuana Use in Past Year,18 or Older,2017-18,Maine,0.245292,0.219786,0.272723
+Marijuana Use in Past Year,18 or Older,2017-18,Maryland,0.148145,0.130144,0.168154
+Marijuana Use in Past Year,18 or Older,2017-18,Massachusetts,0.208656,0.187451,0.231576
+Marijuana Use in Past Year,18 or Older,2017-18,Michigan,0.189145,0.175464,0.20363
+Marijuana Use in Past Year,18 or Older,2017-18,Minnesota,0.159006,0.141168,0.17863
+Marijuana Use in Past Year,18 or Older,2017-18,Mississippi,0.116693,0.101111,0.134318
+Marijuana Use in Past Year,18 or Older,2017-18,Missouri,0.148175,0.130085,0.168294
+Marijuana Use in Past Year,18 or Older,2017-18,Montana,0.200694,0.180013,0.223106
+Marijuana Use in Past Year,18 or Older,2017-18,Nebraska,0.127021,0.111411,0.144462
+Marijuana Use in Past Year,18 or Older,2017-18,Nevada,0.226065,0.201261,0.252958
+Marijuana Use in Past Year,18 or Older,2017-18,New Hampshire,0.208858,0.186527,0.233096
+Marijuana Use in Past Year,18 or Older,2017-18,New Jersey,0.124221,0.110934,0.138851
+Marijuana Use in Past Year,18 or Older,2017-18,New Mexico,0.189879,0.166695,0.215453
+Marijuana Use in Past Year,18 or Older,2017-18,New York,0.155263,0.144273,0.166926
+Marijuana Use in Past Year,18 or Older,2017-18,North Carolina,0.129582,0.115522,0.145072
+Marijuana Use in Past Year,18 or Older,2017-18,North Dakota,0.121663,0.106205,0.139022
+Marijuana Use in Past Year,18 or Older,2017-18,Ohio,0.139615,0.128451,0.151582
+Marijuana Use in Past Year,18 or Older,2017-18,Oklahoma,0.131529,0.114526,0.150628
+Marijuana Use in Past Year,18 or Older,2017-18,Oregon,0.285597,0.261038,0.311492
+Marijuana Use in Past Year,18 or Older,2017-18,Pennsylvania,0.144749,0.132774,0.157607
+Marijuana Use in Past Year,18 or Older,2017-18,Rhode Island,0.212082,0.190673,0.235196
+Marijuana Use in Past Year,18 or Older,2017-18,South Carolina,0.13817,0.120375,0.158122
+Marijuana Use in Past Year,18 or Older,2017-18,South Dakota,0.122566,0.106255,0.140986
+Marijuana Use in Past Year,18 or Older,2017-18,Tennessee,0.132371,0.115821,0.150882
+Marijuana Use in Past Year,18 or Older,2017-18,Texas,0.112119,0.103308,0.121579
+Marijuana Use in Past Year,18 or Older,2017-18,Utah,0.111605,0.096467,0.12878
+Marijuana Use in Past Year,18 or Older,2017-18,Vermont,0.257145,0.232327,0.283634
+Marijuana Use in Past Year,18 or Older,2017-18,Virginia,0.120533,0.107381,0.135052
+Marijuana Use in Past Year,18 or Older,2017-18,Washington,0.241793,0.218739,0.266447
+Marijuana Use in Past Year,18 or Older,2017-18,West Virginia,0.146525,0.128302,0.166841
+Marijuana Use in Past Year,18 or Older,2017-18,Wisconsin,0.137681,0.120192,0.15726
+Marijuana Use in Past Year,18 or Older,2017-18,Wyoming,0.131418,0.113494,0.151689
+Marijuana Use in Past Year,18 or Older,2018-19,Alabama,0.152435,0.132405,0.174886
+Marijuana Use in Past Year,18 or Older,2018-19,Alaska,0.257535,0.233606,0.283011
+Marijuana Use in Past Year,18 or Older,2018-19,Arizona,0.163517,0.142932,0.186423
+Marijuana Use in Past Year,18 or Older,2018-19,Arkansas,0.137798,0.120105,0.157631
+Marijuana Use in Past Year,18 or Older,2018-19,California,0.204802,0.193933,0.216116
+Marijuana Use in Past Year,18 or Older,2018-19,Colorado,0.271876,0.247188,0.298053
+Marijuana Use in Past Year,18 or Older,2018-19,Connecticut,0.19525699999999999,0.173093,0.219506
+Marijuana Use in Past Year,18 or Older,2018-19,Delaware,0.185302,0.163483,0.209305
+Marijuana Use in Past Year,18 or Older,2018-19,District of Columbia,0.279491,0.252383,0.308309
+Marijuana Use in Past Year,18 or Older,2018-19,Florida,0.150254,0.139196,0.162025
+Marijuana Use in Past Year,18 or Older,2018-19,Georgia,0.154164,0.139154,0.170473
+Marijuana Use in Past Year,18 or Older,2018-19,Hawaii,0.161204,0.141427,0.183157
+Marijuana Use in Past Year,18 or Older,2018-19,Idaho,0.142679,0.124406,0.163136
+Marijuana Use in Past Year,18 or Older,2018-19,Illinois,0.166683,0.153087,0.181229
+Marijuana Use in Past Year,18 or Older,2018-19,Indiana,0.170585,0.151762,0.191217
+Marijuana Use in Past Year,18 or Older,2018-19,Iowa,0.125114,0.108382,0.144011
+Marijuana Use in Past Year,18 or Older,2018-19,Kansas,0.149768,0.130376,0.171475
+Marijuana Use in Past Year,18 or Older,2018-19,Kentucky,0.152216,0.133936,0.172495
+Marijuana Use in Past Year,18 or Older,2018-19,Louisiana,0.12525,0.108243,0.144497
+Marijuana Use in Past Year,18 or Older,2018-19,Maine,0.253692,0.228961,0.280124
+Marijuana Use in Past Year,18 or Older,2018-19,Maryland,0.164463,0.145055,0.185902
+Marijuana Use in Past Year,18 or Older,2018-19,Massachusetts,0.226914,0.204753,0.250718
+Marijuana Use in Past Year,18 or Older,2018-19,Michigan,0.215187,0.200586,0.230545
+Marijuana Use in Past Year,18 or Older,2018-19,Minnesota,0.170152,0.150347,0.191976
+Marijuana Use in Past Year,18 or Older,2018-19,Mississippi,0.123287,0.106781,0.141939
+Marijuana Use in Past Year,18 or Older,2018-19,Missouri,0.152665,0.134169,0.1732
+Marijuana Use in Past Year,18 or Older,2018-19,Montana,0.204377,0.181978,0.228762
+Marijuana Use in Past Year,18 or Older,2018-19,Nebraska,0.144051,0.125759,0.164504
+Marijuana Use in Past Year,18 or Older,2018-19,Nevada,0.246545,0.219948,0.275223
+Marijuana Use in Past Year,18 or Older,2018-19,New Hampshire,0.218817,0.195127,0.244511
+Marijuana Use in Past Year,18 or Older,2018-19,New Jersey,0.139518,0.124561,0.155951
+Marijuana Use in Past Year,18 or Older,2018-19,New Mexico,0.206729,0.182874,0.232808
+Marijuana Use in Past Year,18 or Older,2018-19,New York,0.177042,0.164979,0.189787
+Marijuana Use in Past Year,18 or Older,2018-19,North Carolina,0.15312,0.138014,0.169555
+Marijuana Use in Past Year,18 or Older,2018-19,North Dakota,0.129531,0.113494,0.147457
+Marijuana Use in Past Year,18 or Older,2018-19,Ohio,0.162368,0.149339,0.176299
+Marijuana Use in Past Year,18 or Older,2018-19,Oklahoma,0.15834,0.138722,0.180151
+Marijuana Use in Past Year,18 or Older,2018-19,Oregon,0.277422,0.251772,0.304622
+Marijuana Use in Past Year,18 or Older,2018-19,Pennsylvania,0.164773,0.151703,0.178731
+Marijuana Use in Past Year,18 or Older,2018-19,Rhode Island,0.239218,0.214412,0.265923
+Marijuana Use in Past Year,18 or Older,2018-19,South Carolina,0.147727,0.128099,0.169777
+Marijuana Use in Past Year,18 or Older,2018-19,South Dakota,0.112243,0.096499,0.130186
+Marijuana Use in Past Year,18 or Older,2018-19,Tennessee,0.139828,0.121574,0.160323
+Marijuana Use in Past Year,18 or Older,2018-19,Texas,0.123456,0.114103,0.13346
+Marijuana Use in Past Year,18 or Older,2018-19,Utah,0.126588,0.110374,0.144796
+Marijuana Use in Past Year,18 or Older,2018-19,Vermont,0.275206,0.248788,0.303296
+Marijuana Use in Past Year,18 or Older,2018-19,Virginia,0.124795,0.111078,0.139939
+Marijuana Use in Past Year,18 or Older,2018-19,Washington,0.264459,0.238354,0.292327
+Marijuana Use in Past Year,18 or Older,2018-19,West Virginia,0.142799,0.124624,0.163131
+Marijuana Use in Past Year,18 or Older,2018-19,Wisconsin,0.148787,0.130373,0.169295
+Marijuana Use in Past Year,18 or Older,2018-19,Wyoming,0.128076,0.111042,0.147291
+Marijuana Use in Past Year,18 or Older,2021-22,Alabama,0.138887544,0.1192111674,0.1612171548
+Marijuana Use in Past Year,18 or Older,2021-22,Alaska,0.3244678443,0.2901952066,0.3607310777
+Marijuana Use in Past Year,18 or Older,2021-22,Arizona,0.2505650711,0.2197178135,0.284165921
+Marijuana Use in Past Year,18 or Older,2021-22,Arkansas,0.1753926626,0.1499008883,0.2041783007
+Marijuana Use in Past Year,18 or Older,2021-22,California,0.2395904317,0.2236368961,0.2563063206
+Marijuana Use in Past Year,18 or Older,2021-22,Colorado,0.2774138032,0.2495803395,0.3070810815
+Marijuana Use in Past Year,18 or Older,2021-22,Connecticut,0.2302498749,0.2004734304,0.2629942371
+Marijuana Use in Past Year,18 or Older,2021-22,Delaware,0.2084595589,0.1828552712,0.2366109491
+Marijuana Use in Past Year,18 or Older,2021-22,District of Columbia,0.3344018479,0.300827291,0.3697419669
+Marijuana Use in Past Year,18 or Older,2021-22,Florida,0.1782578443,0.1635653897,0.1939640202
+Marijuana Use in Past Year,18 or Older,2021-22,Georgia,0.1840991844,0.1650987646,0.2047500156
+Marijuana Use in Past Year,18 or Older,2021-22,Hawaii,0.1894694966,0.1620589664,0.2202973523
+Marijuana Use in Past Year,18 or Older,2021-22,Idaho,0.1820833644,0.1546209578,0.2131933274
+Marijuana Use in Past Year,18 or Older,2021-22,Illinois,0.2343628808,0.2132027795,0.25693728
+Marijuana Use in Past Year,18 or Older,2021-22,Indiana,0.1950852339,0.173871525,0.2182035573
+Marijuana Use in Past Year,18 or Older,2021-22,Iowa,0.1885929976,0.1604170262,0.2204186059
+Marijuana Use in Past Year,18 or Older,2021-22,Kansas,0.1955323168,0.1710849946,0.222535195
+Marijuana Use in Past Year,18 or Older,2021-22,Kentucky,0.1691694027,0.1474738448,0.1933328841
+Marijuana Use in Past Year,18 or Older,2021-22,Louisiana,0.2053537919,0.1794061456,0.2339841845
+Marijuana Use in Past Year,18 or Older,2021-22,Maine,0.2720894417,0.238095598,0.3089685483
+Marijuana Use in Past Year,18 or Older,2021-22,Maryland,0.2064261091,0.1830609956,0.2319267998
+Marijuana Use in Past Year,18 or Older,2021-22,Massachusetts,0.2974126017,0.2652923798,0.3316661998
+Marijuana Use in Past Year,18 or Older,2021-22,Michigan,0.2685512846,0.2490641134,0.2889764225
+Marijuana Use in Past Year,18 or Older,2021-22,Minnesota,0.2312461949,0.1995310913,0.266325139
+Marijuana Use in Past Year,18 or Older,2021-22,Mississippi,0.1592107862,0.1374139213,0.1837286818
+Marijuana Use in Past Year,18 or Older,2021-22,Missouri,0.2374933428,0.2056093491,0.2726247987
+Marijuana Use in Past Year,18 or Older,2021-22,Montana,0.268710027,0.2319247892,0.3089826225
+Marijuana Use in Past Year,18 or Older,2021-22,Nebraska,0.1642964885,0.1403975403,0.1913579751
+Marijuana Use in Past Year,18 or Older,2021-22,Nevada,0.2953756017,0.2630799354,0.329861235
+Marijuana Use in Past Year,18 or Older,2021-22,New Hampshire,0.206402641,0.1789559529,0.2368445473
+Marijuana Use in Past Year,18 or Older,2021-22,New Jersey,0.2022566474,0.1771866772,0.229882725
+Marijuana Use in Past Year,18 or Older,2021-22,New Mexico,0.276299253,0.2460382819,0.3087579452
+Marijuana Use in Past Year,18 or Older,2021-22,New York,0.2311254343,0.2123345006,0.2510492852
+Marijuana Use in Past Year,18 or Older,2021-22,North Carolina,0.1650080148,0.1433765702,0.189182281
+Marijuana Use in Past Year,18 or Older,2021-22,North Dakota,0.1855106797,0.1565373119,0.2184577709
+Marijuana Use in Past Year,18 or Older,2021-22,Ohio,0.2241042934,0.2072189147,0.2419456784
+Marijuana Use in Past Year,18 or Older,2021-22,Oklahoma,0.2629891489,0.2336241502,0.294626167
+Marijuana Use in Past Year,18 or Older,2021-22,Oregon,0.3280170411,0.2954954149,0.3622773665
+Marijuana Use in Past Year,18 or Older,2021-22,Pennsylvania,0.2002507653,0.1808034478,0.2212249636
+Marijuana Use in Past Year,18 or Older,2021-22,Rhode Island,0.2674495594,0.2315579107,0.3066841621
+Marijuana Use in Past Year,18 or Older,2021-22,South Carolina,0.1699076678,0.1462489891,0.1965126655
+Marijuana Use in Past Year,18 or Older,2021-22,South Dakota,0.1724257526,0.1458951445,0.2026362595
+Marijuana Use in Past Year,18 or Older,2021-22,Tennessee,0.1834577762,0.1582633673,0.2116544494
+Marijuana Use in Past Year,18 or Older,2021-22,Texas,0.1546480087,0.1416009953,0.1686609638
+Marijuana Use in Past Year,18 or Older,2021-22,Utah,0.1514593028,0.1320975891,0.1730929079
+Marijuana Use in Past Year,18 or Older,2021-22,Vermont,0.3437018033,0.3082346357,0.3810023073
+Marijuana Use in Past Year,18 or Older,2021-22,Virginia,0.2025767314,0.1843032467,0.2221685408
+Marijuana Use in Past Year,18 or Older,2021-22,Washington,0.3070329043,0.2747314975,0.3413447025
+Marijuana Use in Past Year,18 or Older,2021-22,West Virginia,0.1924026362,0.1640018253,0.2244015415
+Marijuana Use in Past Year,18 or Older,2021-22,Wisconsin,0.1948239951,0.1723254081,0.2194810389
+Marijuana Use in Past Year,18 or Older,2021-22,Wyoming,0.1715012284,0.1426848874,0.2047473765

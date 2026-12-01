@@ -1,0 +1,24 @@
+state_code,year,sales_type,sales_usd,coverage,source_code,source_url,check
+CA,2024,total,4660340127,calendar,LA-DCR (CDTFA),https://cannabis.lacity.gov/articles/2024-us-cannabis-sales,
+MI,2024,total,3025326231,calendar,LA-DCR (MI CRA),https://cannabis.lacity.gov/articles/2024-us-cannabis-sales,
+IL,2024,total,2007700000,calendar,LA-DCR (IL CROO),https://cannabis.lacity.gov/articles/2024-us-cannabis-sales,HAS Table 1 (IL official): 1722.7M AU + 285.1M med = 2007.8M
+IL,2024,adult_use,1722700000,calendar,HAS-T1 (cannabis.illinois.gov),https://cannabis.illinois.gov/research-and-data/sales-figures.html,
+MA,2024,total,1670300000,calendar,LA-DCR (MA CCC),https://cannabis.lacity.gov/articles/2024-us-cannabis-sales,OLR adult-use 1645.0M (consistent)
+MA,2024,adult_use,1645004967,calendar,CT-OLR Table 5,https://prdext3.cga.ct.gov/2025/rpt/pdf/2025-R-0045.pdf,
+MO,2024,total,1460530000,calendar,LA-DCR (MO DHSS),https://cannabis.lacity.gov/articles/2024-us-cannabis-sales,
+CO,2024,total,1397131978,calendar,LA-DCR (CO DOR),https://cannabis.lacity.gov/articles/2024-us-cannabis-sales,
+MD,2024,total,1235958130,calendar,LA-DCR (MD MCA),https://cannabis.lacity.gov/articles/2024-us-cannabis-sales,
+WA,2024,total,1257812688,FY Jul 2023-Jun 2024,LA-DCR (WA LCB),https://cannabis.lacity.gov/articles/2024-us-cannabis-sales,
+NJ,2024,total,1084038162,calendar,LA-DCR (NJ CRC),https://cannabis.lacity.gov/articles/2024-us-cannabis-sales,OLR adult-use 950.8M (consistent)
+NJ,2024,adult_use,950770276,calendar,CT-OLR Table 5,https://prdext3.cga.ct.gov/2025/rpt/pdf/2025-R-0045.pdf,
+AZ,2024,total,1056312562,calendar,LA-DCR (AZ DOR),https://cannabis.lacity.gov/articles/2024-us-cannabis-sales,
+CT,2024,adult_use,199921314,calendar,CT-OLR Table 5,https://prdext3.cga.ct.gov/2025/rpt/pdf/2025-R-0045.pdf,
+ME,2024,adult_use,243916018,calendar,CT-OLR Table 5,https://prdext3.cga.ct.gov/2025/rpt/pdf/2025-R-0045.pdf,ME OCP (via Marijuana Herald) 243876905; OLR incl. misc. items
+RI,2024,adult_use,94092033,calendar,CT-OLR Table 5,https://prdext3.cga.ct.gov/2025/rpt/pdf/2025-R-0045.pdf,
+MT,2024,total,324271966,calendar,MT DOR (sum of 12 months),https://revenue.mt.gov/cannabis-sales-reports,monthly sums recomputed
+MT,2024,adult_use,277605823,calendar,MT DOR (sum of 12 months),https://revenue.mt.gov/cannabis-sales-reports,monthly sums recomputed
+NV,2024,total,829225193,FY Jul 2023-Jun 2024,NV CCB/DoT,https://ccb.nv.gov/wp-content/uploads/2024/12/CCB-DoT-Release-Annual-Cannabis-Taxable-Sales-Data-for-release.pdf,NV DoT FY24 report: same total
+OR,2024,adult_use,960000000,calendar,OLCC 2025 Supply and Demand Report,https://www.oregonlegislature.gov/citizen_engagement/Reports/2025SupplyandDemand_Full%20Report_1-29-25.pdf,Axios/MJBiz citing OLCC: 960M
+NY,2024,adult_use,869000000,calendar,NY OCM 2024 Market Report,https://cannabis.ny.gov/system/files/documents/2025/04/2024-ocm-market-report-release.pdf,
+OH,2024,adult_use,242167020,partial Aug 6-Dec 28 2024,OH DCC (via Ohio Capital Journal),https://www.news5cleveland.com/news/state/ohio-recreational-marijuana-sales-topped-242-million-in-2024,MJBiz 242.2M
+NM,2024,total,540000000,calendar (approx.),NM RLD CCD (via Marijuana Herald),https://themarijuanaherald.com/?p=16524,approx. value; official CCD dashboard crop.rld.nm.gov not readable

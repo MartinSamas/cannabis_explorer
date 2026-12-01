@@ -1,0 +1,13 @@
+Oficiálne tabuľky SAMHSA NSDUH (Marijuana Use in the Past Year, 18+), z ktorých sú prepísané tieto CSV.
+Prepis cez web 1. 12. 2026; hodnoty sú presne ako v tabuľkách (percentá, p-hodnoty), bez písmen a/b.
+
+chg_2012-2013_2013-2014.csv  https://www.samhsa.gov/data/sites/default/files/NSDUHsaeShortTermCHG2014/NSDUHsaeShortTermCHG2014.htm
+chg_2014-2015_2015-2016.csv  https://www.samhsa.gov/data/sites/default/files/NSDUHsaeShortTermCHG2016/NSDUHsaeShortTermCHG2016.htm
+chg_2016-2017_2017-2018.csv  https://www.samhsa.gov/data/sites/default/files/reports/rpt23236/NSDUHsaeShortTermCHG2018/NSDUHsaeShortTermCHG2018.pdf
+chg_2017-2018_2018-2019.csv  https://www.samhsa.gov/data/sites/default/files/reports/rpt32806/2019NSDUHsaeShortTermCHG/2019NSDUHsaeShortTermCHG/2019NSDUHsaeShortTermCHG.htm
+chg_2021-2022_2022-2023.csv  https://www.samhsa.gov/data/sites/default/files/reports/rpt56189/2023-nsduh-sae-change-tabs-meth/2023-nsduh-sae-change-tables.pdf
+chg_2022-2023_2023-2024.csv  https://www.samhsa.gov/data/sites/default/files/reports/rpt56962/2024-nsduh-sae-change-meth-tabs/2024-nsduh-sae-change-tables.pdf
+pct_2023-2024.csv            https://www.samhsa.gov/data/sites/default/files/reports/rpt56957/2024-nsduh-sae-tables-percent-csvs/2024-nsduh-sae-tables-percent.pdf
+pct_2022-2023.csv            https://www.samhsa.gov/data/sites/default/files/reports/rpt56185/2023-nsduh-sae-tables-percents/2023-nsduh-sae-tables-percent.pdf
+
+Licencia: "This publication is in the public domain and may be reproduced or copied without permission from SAMHSA. Citation of the source is appreciated."

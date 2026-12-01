@@ -1,0 +1,52 @@
+state_code,state,medical_year,medical_source,cbd_lowthc_year,cbd_source,adult_use_effective,adult_use_source,retail_first_sale,retail_source,retail_check,note
+AL,Alabama,2021,MPP-MED,2014,NCSL-T2 (SB 174 Carly's Law),,,,,,
+AK,Alaska,1998,MPP-MED,,,2015-02-24,MPP-AU,2016-10,MPP-AU,CBT 2016-10-29,
+AZ,Arizona,2010,MPP-MED,,,2020-11-30,MPP-AU,2021-01-22,MPP-AU,CBT 2021-01-22,
+AR,Arkansas,2016,MPP-MED,,,,,,,,
+CA,California,1996,MPP-MED,,,2016-11-09,MPP-AU,2018-01-01,MPP-AU,CBT 2018-01-01,
+CO,Colorado,2000,MPP-MED,,,2012-12-10,MPP-AU,2014-01-01,MPP-AU,CBT 2014-01-01,
+CT,Connecticut,2012,MPP-MED,,,2021-07-01,MPP-AU,2023-01-10,MPP-AU,CBT 2023-01-10,
+DE,Delaware,2011,MPP-MED,,,2023-04-26,MPP-AU,2025-08-01,MPP-AU,Rockefeller 2025-08-01,
+DC,District of Columbia,1998,MPP-MED,,,2015-02-26,DC-OAG,,MPP-I71 (sales prohibited),mdwiki: never authorized,Initiative 71: possession/home grow only; Congress (Harris rider) blocks retail; medical 1998 initiative blocked by Congress until 2009
+FL,Florida,2016,MPP-MED,2014,NCSL-T2 (CS for SB 1030),,,,,,
+GA,Georgia,,,2015,NCSL-T2 (HB 1),,,,,,
+HI,Hawaii,2000,MPP-MED,,,,,,,,
+ID,Idaho,,,,NCSL-T2: SB 1146 vetoed 2015,,,,,,No legal cannabis program (CDC Feb 2024)
+IL,Illinois,2013,MPP-MED,,,2020-01-01,MPP-AU,2020-01-01,MPP-AU,CBT 2020-01-01,
+IN,Indiana,,,2017,NCSL-T2 (HB 1148),,,,,,
+IA,Iowa,,,2014,NCSL-T2 (SF 2360; HF 524 of 2017),,,,,,
+KS,Kansas,,,,NCSL-T2 lists SB 28 (2019) - not used,,,,,,CDC (Feb 2024) classifies KS as no legal cannabis program; SB 28 is only an affirmative defense for CBD oil; coded as prohibition (as in team's research questions)
+KY,Kentucky,2023,MPP-MED,2014,NCSL-T2 (SB 124),,,,,,Medical law passed 2023; program operational 2025
+LA,Louisiana,2015,MPP-MED,,,,,,,,
+ME,Maine,1999,MPP-MED,,,2017-01-30,MPP-AU,2020-10-09,MPP-AU,CBT 2020-10-09,
+MD,Maryland,2014,MPP-MED,,,2023-07-01,MD-MCA,2023-07-01,MPP-AU,CBT 2023-07-01,Question 4 approved Nov 2022; possession legal from 2023-07-01
+MA,Massachusetts,2012,MPP-MED,,,2016-12-15,MPP-AU,2018-11-20,MPP-AU,CBT 2018-11-20,
+MI,Michigan,2008,MPP-MED,,,2018-12-06,MPP-AU,2019-12-01,MPP-AU,CBT 2019-12-01,
+MN,Minnesota,2014,MPP-MED,,,2023-08-01,MN-OCM,2025-09-16,MN-OCM-2025,MPP: August 2025,Tribal dispensaries from Aug 2023 not counted as state-licensed retail
+MS,Mississippi,2022,MPP-MED,2014,NCSL-T2 (HB 1231),,,,,,2020 Initiative 65 struck down by court; legislative program 2022
+MO,Missouri,2018,MPP-MED,2014,NCSL-T2 (HB 2238),2022-12-08,MPP-AU,2023-02-03,MPP-AU,CBT 2023-02-03,
+MT,Montana,2004,MPP-MED,,,2021-01-01,MPP-AU,2022-01-01,MPP-AU,CBT 2022-01-01,
+NE,Nebraska,2024,MPP-MED,,,,,,,,Medical initiative approved Nov 2024 (CDC Feb 2024: no program)
+NV,Nevada,2000,MPP-MED (1998 and 2000),,,2017-01-01,MPP-AU,2017-07-01,MPP-AU,CBT 2017-07-01,Constitutional amendment required second voter approval in 2000
+NH,New Hampshire,2013,MPP-MED,,,,,,,,
+NJ,New Jersey,2010,MPP-MED,,,2021-02-22,MPP-AU,2022-04-21,MPP-AU,CBT 2022-04-21,
+NM,New Mexico,2007,MPP-MED,,,2021-04-12,MPP-AU,2022-04-01,MPP-AU,CBT 2022-04-01,
+NY,New York,2014,MPP-MED,,,2021-03-31,MPP-AU,2022-12-29,MPP-AU,CBT 2022-12-29,
+NC,North Carolina,,,2014,NCSL-T2 (HB 1220),,,,,,
+ND,North Dakota,2016,MPP-MED,,,,,,,,
+OH,Ohio,2016,MPP-MED,,,2023-12-07,NORML-2023,2024-08,MPP-AU,Ohio House 2024-08-06,
+OK,Oklahoma,2018,MPP-MED,2015,NCSL-T2 (HB 2154),,,,,,
+OR,Oregon,1998,MPP-MED,,,2015-07-01,MPP-AU,2015-10-01,MPP-AU,CBT 2015-10-01,
+PA,Pennsylvania,2016,MPP-MED,,,,,,,,
+RI,Rhode Island,2006,MPP-MED,,,2022-05,MPP-AU,2022-12-01,MPP-AU,CBT 2022-12-01,
+SC,South Carolina,,,2014,NCSL-T2 (SB 1035),,,,,,
+SD,South Dakota,2020,MPP-MED,,,,,,,,2020 adult-use Amendment A struck down by court - not adult-use
+TN,Tennessee,,,2014,NCSL-T2 (SB 2531),,,,,,
+TX,Texas,2025,MPP-MED (expanded from low-THC),2015,NCSL-T2 (SB 339),,,,,,
+UT,Utah,2018,MPP-MED,2014,NCSL-T2 (HB 105),,,,,,
+VT,Vermont,2004,MPP-MED,,,2018-07-01,MPP-AU,2022-10-01,MPP-AU,CBT 2022-10-01,
+VA,Virginia,2020,MPP-MED,,NCSL-T2: HB 1445 (year not stated),2021,MPP-AU (heading 2021),,MPP-AU (no sales),CBT: stalled,Possession/home grow only; retail provisions not re-enacted
+WA,Washington,1998,MPP-MED,,,2012-12-06,MPP-AU,2014-07,MPP-AU,CBT 2014-07-14,
+WV,West Virginia,2017,MPP-MED,,,,,,,,
+WI,Wisconsin,,,2013,NCSL-T2 (AB 726),,,,,,
+WY,Wyoming,,,2015,NCSL-T2 (HB 32),,,,,,
